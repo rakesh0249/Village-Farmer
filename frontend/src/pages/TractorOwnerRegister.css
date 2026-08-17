@@ -1,0 +1,180 @@
+.tractor-register-page {
+  min-height: 100vh;
+
+  padding: 60px 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #498210;
+}
+
+.tractor-register-container {
+  width: 100%;
+  max-width: 650px;
+
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 22px;
+
+  box-shadow:
+    0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+.register-header {
+  text-align: center;
+
+  margin-bottom: 30px;
+}
+
+.register-icon {
+  width: 80px;
+  height: 80px;
+
+  margin: 0 auto 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #e8f5e9;
+
+  font-size: 42px;
+}
+
+.register-header h1 {
+  color: #1b5e20;
+
+  margin-bottom: 10px;
+}
+
+.register-header p {
+  color: #666;
+
+  line-height: 1.6;
+}
+
+.tractor-register-form {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 7px;
+}
+
+.form-group label {
+  color: #333;
+
+  font-weight: 600;
+
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 14px 16px;
+
+  border: 1px solid #d6dfd6;
+
+  border-radius: 10px;
+
+  outline: none;
+
+  background: #f9fbf9;
+
+  font-size: 15px;
+
+  transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #2e7d32;
+
+  background: white;
+
+  box-shadow:
+    0 0 0 4px rgba(46, 125, 50, 0.1);
+}
+
+.register-btn {
+  margin-top: 10px;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 30px;
+
+  background: #2e7d32;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+  background: #1b5e20;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 20px rgba(27, 94, 32, 0.25);
+}
+
+@media (max-width: 600px) {
+  .tractor-register-page {
+    padding: 30px 15px;
+  }
+
+  .tractor-register-container {
+    padding: 25px 20px;
+
+    border-radius: 16px;
+  }
+
+  .register-header h1 {
+    font-size: 27px;
+  }
+}
+
+.cancel-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 25px;
+  background: #757575;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cancel-btn:hover {
+  background: #424242;
+}

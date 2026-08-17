@@ -1,0 +1,125 @@
+.smart-farming-page {
+  min-height: 100vh;
+  background: #f5f8f2;
+}
+
+/* Hero */
+
+.smart-hero {
+  padding: 80px 20px;
+
+  text-align: center;
+
+  background: #2e7d32;
+
+  color: white;
+}
+
+.smart-hero h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.smart-hero p {
+  font-size: 18px;
+  color: #e8f5e9;
+}
+
+/* Content */
+
+.smart-content {
+  max-width: 1100px;
+
+  margin: auto;
+
+  padding: 70px 20px;
+
+  text-align: center;
+}
+
+.smart-content h2 {
+  color: #1b5e20;
+
+  font-size: 34px;
+}
+
+.smart-content > p {
+  max-width: 700px;
+
+  margin: 15px auto 45px;
+
+  color: #666;
+
+  line-height: 1.7;
+}
+
+/* Cards */
+
+.smart-cards {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+.smart-card {
+  background: white;
+
+  padding: 30px 20px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s ease;
+}
+
+.smart-card:hover {
+  transform: translateY(-8px);
+}
+
+.smart-card span {
+  font-size: 40px;
+}
+
+.smart-card h3 {
+  color: #2e7d32;
+}
+
+.smart-card p {
+  color: #666;
+
+  line-height: 1.6;
+}
+
+/* Mobile */
+
+@media (max-width: 900px) {
+  .smart-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+
+  .smart-hero h1 {
+    font-size: 36px;
+  }
+
+  .smart-cards {
+    grid-template-columns: 1fr;
+  }
+}
+.weather-card {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  cursor: pointer;
+}
+.smart-card {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  cursor: pointer;
+}

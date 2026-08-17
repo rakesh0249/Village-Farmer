@@ -1,0 +1,242 @@
+.farmers-hub {
+  background: #f5f8f2;
+  min-height: 100vh;
+}
+
+/* Hero */
+
+.hub-hero {
+  min-height: 430px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      rgba(27, 94, 32, 0.9),
+      rgba(46, 125, 50, 0.85)
+    );
+}
+
+.hub-content {
+  color: white;
+
+  padding: 30px;
+
+  animation: hubFade 1s ease;
+}
+
+.hub-content span {
+  color: #ffd54f;
+
+  font-size: 18px;
+}
+
+.hub-content h1 {
+  font-size: 55px;
+
+  margin: 15px 0;
+}
+
+.hub-content strong {
+  color: #ffd54f;
+}
+
+.hub-content p {
+  font-size: 19px;
+
+  color: #e8f5e9;
+}
+
+/* Section */
+
+.hub-section {
+  padding: 70px 25px;
+
+  text-align: center;
+}
+
+.hub-section h2 {
+  color: #1b5e20;
+
+  font-size: 35px;
+
+  margin-bottom: 12px;
+}
+
+.hub-description {
+  color: #666;
+
+  max-width: 650px;
+
+  margin: 0 auto 45px;
+
+  line-height: 1.7;
+}
+
+/* Cards */
+
+.hub-grid {
+  max-width: 1150px;
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+.hub-card {
+  background: white;
+
+  padding: 30px 25px;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 5px 20px rgba(0, 0, 0, 0.08);
+
+  transition: 0.4s ease;
+}
+
+.hub-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow:
+    0 15px 30px rgba(0, 0, 0, 0.13);
+}
+
+.hub-icon {
+  width: 75px;
+  height: 75px;
+
+  margin: auto;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #e8f5e9;
+
+  font-size: 38px;
+
+  transition: 0.4s ease;
+}
+
+.hub-card:hover .hub-icon {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.hub-card h3 {
+  color: #2e7d32;
+
+  font-size: 21px;
+
+  margin: 18px 0 10px;
+}
+
+.hub-card p {
+  color: #666;
+
+  line-height: 1.6;
+
+  min-height: 55px;
+}
+
+.hub-card button {
+  border: none;
+
+  background: transparent;
+
+  color: #2e7d32;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  margin-top: 10px;
+}
+
+.hub-card button:hover {
+  color: #1b5e20;
+}
+
+/* CTA */
+
+.hub-cta {
+  padding: 60px 20px;
+
+  text-align: center;
+
+  background: #1b5e20;
+
+  color: white;
+}
+
+.hub-cta h2 {
+  color: #ffd54f;
+
+  font-size: 32px;
+}
+
+.hub-cta p {
+  color: #d7e8d8;
+}
+
+/* Animation */
+
+@keyframes hubFade {
+  from {
+    opacity: 0;
+
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .hub-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+  .hub-hero {
+    min-height: 350px;
+  }
+
+  .hub-content h1 {
+    font-size: 42px;
+  }
+
+  .hub-content p {
+    font-size: 16px;
+  }
+
+  .hub-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hub-section {
+    padding: 50px 20px;
+  }
+}

@@ -1,0 +1,118 @@
+.farm-equipment-page {
+  min-height: 100vh;
+  background: #f5f8f2;
+}
+
+/* Hero */
+
+.equipment-hero {
+  padding: 80px 20px;
+
+  text-align: center;
+
+  background: #2e7d32;
+
+  color: white;
+}
+.equipment-btn{
+  text-decoration: none;
+  padding-top: 20px;
+}
+
+.equipment-hero h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.equipment-hero p {
+  font-size: 18px;
+  color: #e8f5e9;
+}
+
+/* Content */
+
+.equipment-content {
+  max-width: 1100px;
+
+  margin: auto;
+
+  padding: 70px 20px;
+
+  text-align: center;
+}
+
+.equipment-content h2 {
+  color: #1b5e20;
+  font-size: 34px;
+}
+
+.equipment-content > p {
+  max-width: 700px;
+
+  margin: 15px auto 45px;
+
+  color: #666;
+
+  line-height: 1.7;
+}
+
+/* Cards */
+
+.equipment-cards {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+.equipment-card {
+  background: white;
+
+  padding: 30px 20px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s ease;
+}
+
+.equipment-card:hover {
+  transform: translateY(-8px);
+}
+
+.equipment-card span {
+  font-size: 40px;
+}
+
+.equipment-card h3 {
+  color: #2e7d32;
+}
+
+.equipment-card p {
+  color: #666;
+
+  line-height: 1.6;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .equipment-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+  .equipment-hero h1 {
+    font-size: 36px;
+  }
+
+  .equipment-cards {
+    grid-template-columns: 1fr;
+  }
+}

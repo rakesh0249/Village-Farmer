@@ -1,0 +1,181 @@
+.irrigation-register-page {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 50px 20px;
+
+  box-sizing: border-box;
+
+  background:
+    linear-gradient(
+      rgba(27, 94, 32, 0.72),
+      rgba(0, 50, 10, 0.78)
+    );
+}
+
+.irrigation-register-card {
+  width: 100%;
+  max-width: 520px;
+
+  padding: 40px;
+
+  box-sizing: border-box;
+
+  background: rgba(255, 255, 255, 0.97);
+
+  border-radius: 22px;
+
+  text-align: center;
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.25);
+
+  animation: irrigationRegister 0.6s ease;
+  margin-left: 29%;
+}
+
+.irrigation-register-icon {
+  width: 75px;
+  height: 75px;
+
+  margin: 0 auto 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 40px;
+
+  background: #e8f5e9;
+
+  border-radius: 50%;
+}
+
+.irrigation-register-card h1 {
+  margin: 10px 0;
+
+  color: #1b5e20;
+
+  font-size: 30px;
+}
+
+.irrigation-register-card > p {
+  margin-bottom: 25px;
+
+  color: #777;
+}
+
+.irrigation-register-card form {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+
+  text-align: left;
+}
+
+.irrigation-register-card input,
+.irrigation-register-card select {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 14px 16px;
+
+  border: 1px solid #d5ddd5;
+
+  border-radius: 10px;
+
+  outline: none;
+
+  background: #f9fbf9;
+
+  color: #333;
+
+  font-size: 15px;
+
+  transition: 0.3s ease;
+}
+
+.irrigation-register-card input:focus,
+.irrigation-register-card select:focus {
+  border-color: #2e7d32;
+
+  background: white;
+
+  box-shadow:
+    0 0 0 3px rgba(46, 125, 50, 0.1);
+}
+
+.irrigation-register-card button {
+  width: 100%;
+
+  margin-top: 5px;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background: #2e7d32;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.irrigation-register-card button:hover {
+  background: #1b5e20;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px rgba(27, 94, 32, 0.25);
+}
+
+@keyframes irrigationRegister {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+
+  .irrigation-register-page {
+    padding: 30px 15px;
+  }
+
+  .irrigation-register-card {
+    padding: 30px 20px;
+
+    border-radius: 18px;
+  }
+
+  .irrigation-register-card h1 {
+    font-size: 25px;
+  }
+
+  .irrigation-register-icon {
+    width: 65px;
+    height: 65px;
+
+    font-size: 34px;
+  }
+}

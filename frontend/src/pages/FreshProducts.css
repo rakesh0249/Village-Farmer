@@ -1,0 +1,209 @@
+/* ================================
+   FRESH PRODUCTS PAGE
+================================ */
+
+.fresh-products-page {
+  min-height: 100vh;
+  background: #f5f8f2;
+}
+
+/* ================================
+   HERO
+================================ */
+
+.fresh-hero {
+  padding: 90px 20px;
+
+  text-align: center;
+
+  background: linear-gradient(
+    135deg,
+    #2e7d32,
+    #66bb6a
+  );
+
+  color: white;
+}
+
+.fresh-hero-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.fresh-hero h1 {
+  font-size: 48px;
+
+  margin: 0 0 15px;
+}
+
+.fresh-hero h1 span {
+  color: #e8f5e9;
+}
+
+.fresh-hero p {
+  font-size: 18px;
+
+  line-height: 1.7;
+
+  color: #f1f8e9;
+
+  margin: 0;
+}
+
+/* ================================
+   SECTION
+================================ */
+
+.fresh-section {
+  max-width: 1150px;
+
+  margin: auto;
+
+  padding: 70px 20px;
+
+  text-align: center;
+}
+
+.fresh-section h2 {
+  font-size: 36px;
+
+  color: #1b5e20;
+
+  margin-bottom: 15px;
+}
+
+.fresh-intro {
+  max-width: 750px;
+
+  margin: 0 auto 50px;
+
+  color: #666;
+
+  line-height: 1.7;
+}
+
+/* ================================
+   CARDS
+================================ */
+
+.fresh-cards {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+.fresh-card {
+  background: white;
+
+  padding: 35px 25px;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.07);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.fresh-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 15px 35px rgba(46, 125, 50, 0.15);
+}
+
+.fresh-icon {
+  font-size: 48px;
+
+  margin-bottom: 15px;
+}
+
+.fresh-card h3 {
+  color: #2e7d32;
+
+  font-size: 21px;
+
+  margin-bottom: 12px;
+}
+
+.fresh-card p {
+  color: #666;
+
+  line-height: 1.7;
+
+  margin: 0;
+}
+
+/* ================================
+   CTA
+================================ */
+
+.fresh-cta {
+  padding: 65px 20px;
+
+  text-align: center;
+
+  background: #e8f5e9;
+}
+
+.fresh-cta h2 {
+  color: #1b5e20;
+
+  font-size: 32px;
+
+  margin-bottom: 12px;
+}
+
+.fresh-cta p {
+  color: #555;
+
+  font-size: 17px;
+}
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 900px) {
+
+  .fresh-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+
+  .fresh-hero {
+    padding: 65px 20px;
+  }
+
+  .fresh-hero h1 {
+    font-size: 36px;
+  }
+
+  .fresh-hero p {
+    font-size: 16px;
+  }
+
+  .fresh-section {
+    padding: 50px 15px;
+  }
+
+  .fresh-section h2 {
+    font-size: 29px;
+  }
+
+  .fresh-cards {
+    grid-template-columns: 1fr;
+  }
+
+}

@@ -1,0 +1,168 @@
+.water-page {
+  min-height: 100vh;
+  background: #f4f9f8;
+}
+
+/* Hero */
+
+.water-hero {
+  padding: 90px 20px;
+  text-align: center;
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #00695c,
+    #26a69a
+  );
+}
+
+.water-hero h1 {
+  font-size: 48px;
+  margin: 0 0 15px;
+}
+
+.water-hero h1 span {
+  color: #b2dfdb;
+}
+
+.water-hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #e0f2f1;
+}
+
+/* Section */
+
+.water-section {
+  max-width: 1150px;
+  margin: auto;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.water-section h2 {
+  font-size: 36px;
+  color: #00695c;
+}
+
+.water-intro {
+  max-width: 750px;
+  margin: 15px auto 50px;
+  color: #666;
+  line-height: 1.7;
+}
+
+/* Cards */
+
+.water-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.water-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.07);
+
+  transition: 0.3s ease;
+}
+
+.water-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 15px 35px rgba(0, 105, 92, 0.15);
+}
+
+.water-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.water-card h3 {
+  color: #00897b;
+}
+
+.water-card p {
+  color: #666;
+  line-height: 1.7;
+}
+
+/* Tips */
+
+.water-tips {
+  padding: 70px 20px;
+  text-align: center;
+  background: #e0f2f1;
+}
+
+.water-tips h2 {
+  color: #00695c;
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+.water-tip-container {
+  max-width: 850px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.water-tip {
+  background: white;
+  padding: 20px;
+
+  border-radius: 12px;
+
+  color: #444;
+
+  text-align: left;
+
+  box-shadow:
+    0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .water-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+  .water-hero {
+    padding: 65px 20px;
+  }
+
+  .water-hero h1 {
+    font-size: 36px;
+  }
+
+  .water-section {
+    padding: 50px 15px;
+  }
+
+  .water-section h2 {
+    font-size: 29px;
+  }
+
+  .water-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .water-tip-container {
+    grid-template-columns: 1fr;
+  }
+}

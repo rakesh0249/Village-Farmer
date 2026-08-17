@@ -1,0 +1,242 @@
+/* ================================
+   CROP GUIDANCE PAGE
+================================ */
+
+.crop-guidance-page {
+  min-height: 100vh;
+  background: #f5f8f2;
+}
+
+/* ================================
+   HERO
+================================ */
+
+.crop-hero {
+  padding: 90px 20px;
+
+  text-align: center;
+
+  background: linear-gradient(
+    135deg,
+    #1b5e20,
+    #43a047
+  );
+
+  color: white;
+}
+
+.crop-hero-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.crop-hero h1 {
+  font-size: 48px;
+  margin: 0 0 15px;
+}
+
+.crop-hero h1 span {
+  color: #c8e6c9;
+}
+
+.crop-hero p {
+  font-size: 18px;
+  line-height: 1.7;
+
+  color: #e8f5e9;
+
+  margin: 0;
+}
+
+/* ================================
+   INTRO
+================================ */
+
+.crop-intro {
+  max-width: 1150px;
+
+  margin: auto;
+
+  padding: 70px 20px;
+
+  text-align: center;
+}
+
+.crop-intro h2 {
+  font-size: 36px;
+
+  color: #1b5e20;
+
+  margin-bottom: 15px;
+}
+
+.crop-intro > p {
+  max-width: 750px;
+
+  margin: 0 auto 50px;
+
+  color: #666;
+
+  line-height: 1.7;
+}
+
+/* ================================
+   CARDS
+================================ */
+
+.crop-cards {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+.crop-card {
+  background: white;
+
+  padding: 35px 25px;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.07);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.crop-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 15px 35px rgba(46, 125, 50, 0.15);
+}
+
+.crop-icon {
+  font-size: 45px;
+
+  margin-bottom: 15px;
+}
+
+.crop-card h3 {
+  color: #2e7d32;
+
+  font-size: 21px;
+
+  margin-bottom: 12px;
+}
+
+.crop-card p {
+  color: #666;
+
+  line-height: 1.7;
+
+  margin: 0;
+}
+
+/* ================================
+   TIPS
+================================ */
+
+.crop-tips {
+  padding: 70px 20px;
+
+  background: #e8f5e9;
+
+  text-align: center;
+}
+
+.crop-tips h2 {
+  color: #1b5e20;
+
+  font-size: 32px;
+
+  margin-bottom: 35px;
+}
+
+.tips-container {
+  max-width: 850px;
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 18px;
+}
+
+.tip {
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 12px;
+
+  color: #444;
+
+  text-align: left;
+
+  box-shadow:
+    0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.tip span {
+  color: #2e7d32;
+
+  font-weight: bold;
+
+  font-size: 20px;
+
+  margin-right: 10px;
+}
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 900px) {
+
+  .crop-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+
+  .crop-hero {
+    padding: 65px 20px;
+  }
+
+  .crop-hero h1 {
+    font-size: 36px;
+  }
+
+  .crop-hero p {
+    font-size: 16px;
+  }
+
+  .crop-intro {
+    padding: 50px 15px;
+  }
+
+  .crop-intro h2 {
+    font-size: 29px;
+  }
+
+  .crop-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .tips-container {
+    grid-template-columns: 1fr;
+  }
+
+}

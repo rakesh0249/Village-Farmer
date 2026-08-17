@@ -1,0 +1,325 @@
+.farming-tools-page {
+  min-height: 100vh;
+  background: #f5f8f2;
+}
+
+/* Hero */
+
+.farming-tools-hero {
+  padding: 80px 20px;
+  text-align: center;
+
+  background: linear-gradient(
+    135deg,
+    #33691e,
+    #8bc34a
+  );
+
+  color: white;
+}
+
+.farming-tools-hero h1 {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.farming-tools-hero p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Section */
+
+.farming-tools-section {
+  max-width: 1150px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.farming-tools-section h2 {
+  text-align: center;
+  color: #33691e;
+  font-size: 32px;
+}
+
+.tools-intro {
+  max-width: 700px;
+  margin: 15px auto 40px;
+
+  text-align: center;
+  color: #666;
+  line-height: 1.7;
+}
+
+/* Cards */
+
+.farming-tools-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.farming-tool-card {
+  background: white;
+  padding: 30px;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s ease;
+}
+
+.farming-tool-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 15px 35px rgba(51, 105, 30, 0.18);
+}
+
+/* Icon */
+
+.tool-icon {
+  width: 70px;
+  height: 70px;
+
+  margin: 0 auto 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #f1f8e9;
+
+  font-size: 38px;
+}
+
+.farming-tool-card h3 {
+  text-align: center;
+
+  color: #33691e;
+
+  margin-bottom: 20px;
+}
+
+.farming-tool-card p {
+  color: #555;
+
+  line-height: 1.6;
+
+  margin: 9px 0;
+}
+
+/* Availability */
+
+.tool-available,
+.tool-busy {
+  display: inline-block;
+
+  margin-top: 10px;
+
+  padding: 6px 12px;
+
+  border-radius: 20px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+.tool-available {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.tool-busy {
+  background: #ffebee;
+  color: #c62828;
+}
+
+/* Button */
+
+.tool-contact-btn {
+  width: 100%;
+
+  margin-top: 20px;
+
+  padding: 13px;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background: #558b2f;
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+  
+  text-decoration : none;
+}
+
+.tool-contact-btn:hover {
+  background: #33691e;
+
+  transform: translateY(-2px);
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .farming-tools-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .farming-tools-hero {
+    padding: 60px 20px;
+  }
+
+  .farming-tools-hero h1 {
+    font-size: 34px;
+  }
+
+  .farming-tools-container {
+    grid-template-columns: 1fr;
+  }
+
+  .farming-tools-section {
+    padding: 45px 15px;
+  }
+}
+
+.tools-header {
+  max-width: 1100px;
+  margin: 0 auto 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+}
+
+.add-tool-owner-btn {
+  display: inline-block;
+
+  padding: 13px 22px;
+
+  background: #2e7d32;
+  color: white;
+
+  border-radius: 25px;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  transition: 0.3s ease;
+}
+
+.add-tool-owner-btn:hover {
+  background: #1b5e20;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 18px rgba(46, 125, 50, 0.25);
+}
+
+@media (max-width: 700px) {
+
+  .tools-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .add-tool-owner-btn {
+    width: 100%;
+    max-width: 250px;
+    text-align: center;
+  }
+}
+
+.edit-tool-btn {
+  width: 100%;
+
+  margin-top: 10px;
+
+  padding: 11px;
+
+  border: 2px solid #2e7d32;
+
+  border-radius: 25px;
+
+  background: white;
+
+  color: #2e7d32;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.edit-tool-btn:hover {
+  background: #2e7d32;
+
+  color: white;
+
+  transform: translateY(-2px);
+}
+
+.owner-action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.edit-tool-btn,
+.delete-tool-btn {
+  width: 100%;
+  padding: 11px 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.edit-tool-btn {
+  background: #2e7d32;
+  color: white;
+}
+
+.edit-tool-btn:hover {
+  background: #1b5e20;
+}
+
+.delete-tool-btn {
+  background: #d32f2f;
+  color: white;
+}
+
+.delete-tool-btn:hover {
+  background: #b71c1c;
+}

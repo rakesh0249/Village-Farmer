@@ -1,0 +1,472 @@
+.home {
+  width: 100%;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+  min-height: 80vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      rgba(0, 60, 15, 0.45),
+      rgba(0, 30, 5, 0.55)
+    ),
+    url("../assets/VillageFarmer_Farming_Background.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: white;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hero Content */
+
+.hero-content {
+  max-width: 800px;
+
+  padding: 30px;
+
+  position: relative;
+  z-index: 2;
+
+  animation: heroFade 1s ease;
+}
+
+.hero h1 {
+  font-size: 52px;
+
+  margin-bottom: 20px;
+
+  text-shadow:
+    0 3px 10px rgba(0, 0, 0, 0.5);
+}
+
+.hero h1 span {
+  color: #ffd54f;
+}
+
+.hero p {
+  font-size: 20px;
+
+  line-height: 1.6;
+
+  margin-bottom: 30px;
+
+  text-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* =========================
+   HERO BUTTONS
+========================= */
+
+.hero-buttons {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 15px;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 13px 28px;
+
+  border-radius: 30px;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+
+  text-decoration: none;
+
+  display: inline-block;
+}
+
+/* Explore Now */
+
+.primary-btn {
+  border: none;
+
+  background: #2e7d32;
+
+  color: white;
+}
+
+.primary-btn:hover {
+  background: #1b5e20;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Learn More */
+
+.secondary-btn {
+  border: 2px solid white;
+
+  background: transparent;
+
+  color: white;
+}
+
+.secondary-btn:hover {
+  background: white;
+
+  color: #1b5e20;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* =========================
+   FEATURES
+========================= */
+
+.features {
+  padding: 70px 30px;
+
+  text-align: center;
+
+  background: #f5f8f2;
+}
+
+.features h2 {
+  font-size: 35px;
+
+  color: #1b5e20;
+
+  margin-bottom: 40px;
+}
+
+.feature-container {
+  max-width: 1100px;
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+.feature-card {
+  background: white;
+
+  padding: 35px 25px;
+
+  border-radius: 15px;
+
+  box-shadow:
+    0 5px 20px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.icon {
+  font-size: 45px;
+}
+
+.feature-card h3 {
+  color: #2e7d32;
+
+  font-size: 22px;
+}
+
+.feature-card p {
+  color: #666;
+
+  line-height: 1.6;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-home {
+  min-height: 400px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 60px 30px;
+
+  background: #e8f5e9;
+}
+
+.about-home div {
+  max-width: 700px;
+}
+
+.about-home h2 {
+  font-size: 35px;
+
+  color: #1b5e20;
+}
+
+.about-home p {
+  color: #555;
+
+  font-size: 18px;
+
+  line-height: 1.7;
+
+  margin-bottom: 25px;
+}
+
+/* =========================
+   HERO ANIMATION
+========================= */
+
+@keyframes heroFade {
+
+  from {
+    opacity: 0;
+
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+  .hero {
+    min-height: 70vh;
+
+    background-position: center;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 17px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+
+    align-items: center;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    width: 220px;
+
+    box-sizing: border-box;
+  }
+
+  .feature-container {
+    grid-template-columns: 1fr;
+  }
+
+  .features {
+    padding: 50px 20px;
+  }
+
+  .about-home h2 {
+    font-size: 28px;
+  }
+
+  .about-home p {
+    font-size: 16px;
+  }
+}
+
+.ai-farmer-section {
+  padding: 70px 30px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #e8f5e9,
+      #f1f8e9
+    );
+}
+
+.ai-farmer-content {
+  max-width: 1100px;
+
+  margin: auto;
+
+  padding: 45px;
+
+  display: flex;
+  align-items: center;
+  gap: 40px;
+
+  background: white;
+
+  border-radius: 25px;
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.08);
+
+  border-left: 6px solid #2e7d32;
+}
+
+.ai-farmer-icon {
+  min-width: 130px;
+  height: 130px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 65px;
+
+  background: #e8f5e9;
+
+  border-radius: 50%;
+}
+
+.ai-farmer-text {
+  flex: 1;
+}
+
+.ai-badge {
+  display: inline-block;
+
+  padding: 6px 14px;
+
+  border-radius: 20px;
+
+  background: #e8f5e9;
+
+  color: #2e7d32;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+}
+
+.ai-farmer-text h2 {
+  margin: 12px 0;
+
+  font-size: 35px;
+
+  color: #1b5e20;
+}
+
+.ai-farmer-text h2 span {
+  color: #43a047;
+}
+
+.ai-farmer-text p {
+  max-width: 700px;
+
+  color: #666;
+
+  font-size: 17px;
+
+  line-height: 1.7;
+
+  margin-bottom: 25px;
+}
+
+.ai-assistant-btn {
+  display: inline-block;
+
+  padding: 13px 26px;
+
+  background: #2e7d32;
+
+  color: white;
+
+  border-radius: 25px;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.ai-assistant-btn:hover {
+  background: #1b5e20;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 20px rgba(46, 125, 50, 0.25);
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .ai-farmer-section {
+    padding: 50px 20px;
+  }
+
+  .ai-farmer-content {
+    padding: 30px 20px;
+
+    flex-direction: column;
+
+    text-align: center;
+  }
+
+  .ai-farmer-icon {
+    min-width: 100px;
+    width: 100px;
+    height: 100px;
+
+    font-size: 50px;
+  }
+
+  .ai-farmer-text h2 {
+    font-size: 28px;
+  }
+
+  .ai-farmer-text p {
+    font-size: 15px;
+  }
+}

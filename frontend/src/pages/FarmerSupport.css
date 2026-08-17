@@ -1,0 +1,161 @@
+.farmer-support-page {
+  min-height: 100vh;
+  background: #f5f8f2;
+}
+
+/* Hero */
+
+.support-hero {
+  padding: 90px 20px;
+  text-align: center;
+
+  background: linear-gradient(
+    135deg,
+    #4e342e,
+    #795548
+  );
+
+  color: white;
+}
+
+.support-hero-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.support-hero h1 {
+  font-size: 48px;
+  margin: 0 0 15px;
+}
+
+.support-hero h1 span {
+  color: #d7ccc8;
+}
+
+.support-hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #efebe9;
+}
+
+/* Section */
+
+.support-section {
+  max-width: 1150px;
+  margin: auto;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.support-section h2 {
+  font-size: 36px;
+  color: #4e342e;
+}
+
+.support-intro {
+  max-width: 750px;
+  margin: 15px auto 50px;
+
+  color: #666;
+  line-height: 1.7;
+}
+
+/* Cards */
+
+.support-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.support-card {
+  background: white;
+
+  padding: 35px 25px;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.07);
+
+  transition: 0.3s ease;
+}
+
+.support-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 15px 35px rgba(78, 52, 46, 0.15);
+}
+
+.support-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.support-card h3 {
+  color: #6d4c41;
+  font-size: 21px;
+}
+
+.support-card p {
+  color: #666;
+  line-height: 1.7;
+}
+
+/* CTA */
+
+.support-cta {
+  padding: 70px 20px;
+
+  text-align: center;
+
+  background: #efebe9;
+}
+
+.support-cta h2 {
+  color: #4e342e;
+  font-size: 32px;
+}
+
+.support-cta p {
+  color: #555;
+  font-size: 17px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .support-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+  .support-hero {
+    padding: 65px 20px;
+  }
+
+  .support-hero h1 {
+    font-size: 36px;
+  }
+
+  .support-hero p {
+    font-size: 16px;
+  }
+
+  .support-section {
+    padding: 50px 15px;
+  }
+
+  .support-section h2 {
+    font-size: 29px;
+  }
+
+  .support-cards {
+    grid-template-columns: 1fr;
+  }
+}

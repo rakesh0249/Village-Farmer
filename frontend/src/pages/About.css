@@ -1,0 +1,312 @@
+.about-page {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Hero */
+
+.about-hero {
+  min-height: 45vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  background: linear-gradient(
+    rgba(27, 94, 32, 0.85),
+    rgba(46, 125, 50, 0.85)
+  );
+
+  color: white;
+}
+
+.about-hero-content {
+  padding: 30px;
+
+  animation: aboutFade 1s ease;
+}
+
+.about-hero h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.about-hero h1 span {
+  color: #ffd54f;
+}
+
+.about-hero p {
+  font-size: 19px;
+}
+
+/* About Content */
+
+.about-content {
+  max-width: 1100px;
+  margin: auto;
+
+  padding: 80px 30px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 60px;
+
+  align-items: center;
+}
+
+/* Image */
+
+.about-image {
+  min-height: 350px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 20px;
+
+  background: linear-gradient(
+    135deg,
+    #81c784,
+    #2e7d32
+  );
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+  transition: 0.4s ease;
+}
+
+.about-image:hover {
+  transform: scale(1.03);
+}
+
+.farmer-icon {
+  font-size: 150px;
+}
+
+/* Text */
+
+.about-text h2 {
+  font-size: 35px;
+  color: #1b5e20;
+
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: #555;
+
+  font-size: 17px;
+  line-height: 1.8;
+
+  margin-bottom: 15px;
+}
+
+.about-btn {
+  margin-top: 15px;
+
+  padding: 13px 28px;
+
+  border: none;
+  border-radius: 30px;
+
+  background: #2e7d32;
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+
+.about-btn:hover {
+  background: #1b5e20;
+  transform: translateY(-3px);
+}
+
+/* Mission */
+
+.mission-section {
+  padding: 80px 30px;
+
+  text-align: center;
+
+  background: #f5f8f2;
+}
+
+.mission-section > h2 {
+  color: #1b5e20;
+
+  font-size: 35px;
+
+  margin-bottom: 45px;
+}
+
+.mission-container {
+  max-width: 1100px;
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+.mission-card {
+  background: white;
+
+  padding: 35px 25px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+  transition: 0.4s ease;
+}
+
+.mission-card:hover {
+  transform: translateY(-10px);
+}
+
+.mission-icon {
+  font-size: 45px;
+}
+
+.mission-card h3 {
+  color: #2e7d32;
+
+  font-size: 22px;
+}
+
+.mission-card p {
+  color: #666;
+
+  line-height: 1.7;
+}
+
+/* Stats */
+
+.stats {
+  padding: 60px 30px;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+
+  text-align: center;
+
+  background: #1b5e20;
+
+  color: white;
+}
+
+.stat-box h2 {
+  color: #ffd54f;
+
+  font-size: 35px;
+
+  margin: 0 0 5px;
+}
+
+.stat-box p {
+  margin: 0;
+
+  font-size: 16px;
+}
+
+/* Animation */
+
+@keyframes aboutFade {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .about-hero {
+    min-height: 40vh;
+  }
+
+  .about-hero h1 {
+    font-size: 36px;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+
+    padding: 50px 20px;
+
+    gap: 35px;
+  }
+
+  .about-image {
+    min-height: 280px;
+  }
+
+  .farmer-icon {
+    font-size: 110px;
+  }
+
+  .mission-container {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+
+    padding: 45px 20px;
+  }
+}
+
+.stat-box {
+  transition: transform 0.3s ease;
+}
+
+.stat-box:hover {
+  transform: translateY(-8px);
+}
+
+.stat-box h2 {
+  color: #ffd54f;
+  font-size: 38px;
+  margin: 0 0 5px;
+
+  animation: countFade 0.8s ease;
+}
+
+.stat-box p {
+  margin: 0;
+  color: white;
+  font-size: 16px;
+}
+
+@keyframes countFade {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

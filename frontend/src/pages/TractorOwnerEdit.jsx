@@ -1,0 +1,15 @@
+import { useEffect, useState } from "react";
+import { useNavigate, useParams } from "react-router-dom";
+import { ownerApi } from "../api";
+import "./TractorOwnerRegister.css";
+
+function TractorOwnerEdit() {
+  const { id } = useParams(); const navigate = useNavigate();
+  const [formData, setFormData] = useState({ name: "", phone: "", location: "", tractorModel: "", tractorNumber: "", experience: "", availability: "Available" });
+  const [loading, setLoading] = useState(false);
+  useEffect(() => { ownerApi.get("tractor", id).then(({ listing }) => { const user = JSON.parse(localStorage.getItem("villageFarmerUser") || "null"); if (!user || user.id !== listing.ownerId) throw new Error("You can edit only your own tractor details!"); setFormData({ name: listing.name, phone: listing.phone, location: listing.location, tractorModel: listing.tractorModel || "", tractorNumber: listing.tractorNumber || "", experience: listing.experience, availability: listing.availability }); }).catch(error => { alert(error.message); navigate("/tractor-owners"); }); }, [id, navigate]);
+  const handleChange = e => setFormData({ ...formData, [e.target.name]: e.target.value });
+  const submit = async e => { e.preventDefault(); try { setLoading(true); await ownerApi.update("tractor", id, formData); alert("Tractor owner details updated successfully! 🚜✅"); navigate("/tractor-owners"); } catch (error) { alert(error.message); } finally { setLoading(false); } };
+  return <div className="tractor-register-page"><div className="tractor-register-container"><div className="register-header"><div className="register-icon">✏️</div><h1>Edit Tractor Details</h1><p>Update your tractor owner details.</p></div><form className="tractor-register-form" onSubmit={submit}><div className="form-group"><label>Owner Name</label><input name="name" value={formData.name} onChange={handleChange} required /></div><div className="form-group"><label>Phone Number</label><input name="phone" value={formData.phone} onChange={handleChange} required /></div><div className="form-group"><label>Location</label><input name="location" value={formData.location} onChange={handleChange} required /></div><div className="form-group"><label>Tractor Model</label><input name="tractorModel" value={formData.tractorModel} onChange={handleChange} required /></div><div className="form-group"><label>Tractor Registration Number</label><input name="tractorNumber" value={formData.tractorNumber} onChange={handleChange} required /></div><div className="form-group"><label>Experience</label><input name="experience" value={formData.experience} onChange={handleChange} required /></div><div className="form-group"><label>Availability</label><select name="availability" value={formData.availability} onChange={handleChange}><option>Available</option><option>Busy</option></select></div><button type="submit" className="register-btn" disabled={loading}>{loading ? "Updating..." : "💾 Update Details"}</button><button type="button" className="register-btn" onClick={() => navigate("/tractor-owners")}>Cancel</button></form></div></div>;
+}
+export default TractorOwnerEdit;
