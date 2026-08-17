@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { ownerApi } from "../api";
-import "./HarvestingMachineOwnerRegister.css";
+import "./HarvestingMachineownerRegister.css";
 
 function HarvestingMachineOwnerRegister() {
   const navigate = useNavigate();

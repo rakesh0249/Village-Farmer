@@ -1,4 +1,4 @@
-import "./FarmersHub.css";
+import "./farmersHub.css";
 
 function FarmersHub() {
   const features = [
